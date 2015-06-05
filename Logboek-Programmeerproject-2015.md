@@ -1,0 +1,35 @@
+**Maandag 1 juni**  
+Orientatie op project. Idee: exoplaneten, interactieve visualisatie.   
+	Verschillende plotjes met mogelijkheid tot selectie.   
+	Kaart van het heelal?   
+	Geselecteerde exoplaneet verschijnt in beeld in baan om ster  
+
+Bronnen:  
+	Data:			http://exoplanets.org/  
+	Nasa-data:		http://exoplanetarchive.ipac.caltech.edu/  
+	D3 visualisatie:	http://exoplanet.hanno-rein.de/  
+	
+Opzet: Visualisatie samenstelling van main skymap met een scherm met planeet specifieke informatie van de geselecteerde planeet. Een orbit vergelijker? Of alleen de orbit van de geselecteerde planeet met de habital zone van de ster afgebeeld  
+
+**Dinsdag 2 juni**  
+Idee krijgt vorm. Eén hoofdscherm met alle planeten, en een aside scherm met gedetailleerdere informatie over geselecteerde planeet (orbit, lightcurve).  Skymap kan overgaan in verschillende scatterplots (bijv. de 3e wet van kepler, ).  
+Ik haal mijn data van:  
+data:		http://exoplanetarchive.ipac.caltech.edu/  
+Hier zijn ook lightcurves te vinden.   
+
+**Donderdag 4 juni**  
+Eerste scatterplot staat. Nog probleem met enkele uitschieters, die schalen de scatterplot verkeerd. 
+Ideeën:    
+	- Scatterplot en skymap zoomable maken  
+	- Centrale knop switchen tussen skymap/scatterplot  
+	- Axis title clickable maken voor kiezen andere variabele (switchen tussen scatterplots)  
+
+Beslissingen:  
+	- Orbit model  heeft de earth orbit (cirkel met straat AU) als referentie. Voor orbits kleiner dan AU schaalt de orbit. Voor orbits groter dan AU schaalt de baan van de aarde.   
+	- pointer in multiplanet view moet springen naar dichtsbijzijnde planeet, selecteren is nu te lastig. Hiervoor kan hetzelfde mechanisme als de crosshair in de temperaturegraph van data toolkit gebruikt worden.  
+
+Bereikt:  
+	- Scatterplot scalen en begin gemaakt aan functie om over te gaan naar andere scatterplot  
+	- Interactie tussen multiplanet view en singleplanet view, muis op een data point in de scatterplot geeft nu een simpel model van de baan van de betreffende planeet.  
+	- Positioning op pagina. Kan misschien nog beter gemaakt worden voor kleinere schermen.  
+
