@@ -33,14 +33,14 @@ Bereikt:
 	- Interactie tussen multiplanet view en singleplanet view, muis op een data point in de scatterplot geeft nu een simpel model van de baan van de betreffende planeet.  
 	- Positioning op pagina. Kan misschien nog beter gemaakt worden voor kleinere schermen.  
 
-**Vrijdag 5 juni**
+**Vrijdag 5 juni**  
 Kan nu switchen tussen twee scatterplots, ook eerste prototype van de singleplanetview gemaakt met orbits in de juiste verhouding. Na end of the week stand-up besloten om niet de cheesy zwarte achtergrond te behouden. Volgende stap wordt assen toevoegen aan de scatterplot en schakelen tussen alle mogelijke scatterplots mogelijk maken. 
-
-
-**Maandag 8 juni**
-Bereikt:
-	- Planeetbanen zijn nu in hun juiste (ellips)vorm en ster in het midden geplaatst in de juiste verhouding => niet te zien dus...
-	- Begin gemaakt met de functie om tussen scatterplots te kunnen wisselen. Enige tijd bezig geweest met uitzoeken hoe je in javascript een property van een object variabel kan aanroepen. Dit is nodig omdat alle data dimensies als object properties zijn gegeven. 
+  
+  
+**Maandag 8 juni**  
+Bereikt:  
+	- Planeetbanen zijn nu in hun juiste (ellips)vorm en ster in het midden geplaatst in de juiste verhouding => niet te zien dus...  
+	- Begin gemaakt met de functie om tussen scatterplots te kunnen wisselen. Enige tijd bezig geweest met uitzoeken hoe je in javascript een property van een object variabel kan aanroepen. Dit is nodig omdat alle data dimensies als object properties zijn gegeven.   
   
 
 
