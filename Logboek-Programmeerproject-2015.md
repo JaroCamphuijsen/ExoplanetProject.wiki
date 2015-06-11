@@ -41,7 +41,13 @@ Kan nu switchen tussen twee scatterplots, ook eerste prototype van de singleplan
 Bereikt:  
 	- Planeetbanen zijn nu in hun juiste (ellips)vorm en ster in het midden geplaatst in de juiste verhouding => niet te zien dus...  
 	- Begin gemaakt met de functie om tussen scatterplots te kunnen wisselen. Enige tijd bezig geweest met uitzoeken hoe je in javascript een property van een object variabel kan aanroepen. Dit is nodig omdat alle data dimensies als object properties zijn gegeven.   
-  
 
 
+**Dinsdag 9 juni**  
+Code review (door Marten):  
+	- 
+Bereikt:  
+	- Transitions werken goed.   
+	- Structuur aangebracht in code    
 
+**Donderdag 11 juni**  
