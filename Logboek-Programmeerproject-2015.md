@@ -51,3 +51,9 @@ Bereikt:
 	- Structuur aangebracht in code    
 
 **Donderdag 11 juni**  
+Bereikt:  
+	- Assen aan de plot toegevoegd (duurde heel lang vanwege stom klein foutje: select("xAxis") ipv (".xAxis"))
+	- Data points highlight 
+	- Begonnen met interactieve assen => dropdown menu met dimensies
+	- Code verder structureren en comments plaatsen
+	- Gezocht naar het zoomable maken van mijn plots
