@@ -49,36 +49,36 @@ Bereikt:
 	- Transitions werken goed.   
 	- Structuur aangebracht in code    
 
-**Donderdag 11 juni**  
+**Donderdag 11 juni**    
+Bereikt:    
+	- Assen aan de plot toegevoegd (duurde heel lang vanwege stom klein foutje: select("xAxis") ipv (".xAxis"))  
+	- Data points highlight   
+	- Begonnen met interactieve assen => dropdown menu met dimensies  
+	- Code verder structureren en comments plaatsen  
+	- Gezocht naar het zoomable maken van mijn plots  
+
+**Vrijdag 12 juni**    
+Afwezig ivm optreden met bandje  
+
+**Maandag 17 juni**  
 Bereikt:  
-	- Assen aan de plot toegevoegd (duurde heel lang vanwege stom klein foutje: select("xAxis") ipv (".xAxis"))
-	- Data points highlight 
-	- Begonnen met interactieve assen => dropdown menu met dimensies
-	- Code verder structureren en comments plaatsen
-	- Gezocht naar het zoomable maken van mijn plots
-
-**Vrijdag 12 juni**  
-Afwezig ivm optreden met bandje
-
-**Maandag 17 juni**
-Bereikt:
-	- Vorderingen gemaakt met interactieve assen. Assen zijn nu de knop om een random dimensie te kiezen.
-	- Singleplanet info window gemaakt
-	- Data dimensies geselecteerd die interessant zijn voor encyclopedie
-	- Verdiept in code structure en modules in javascript. Meer object oriented programming proberen in te brengen.
+	- Vorderingen gemaakt met interactieve assen. Assen zijn nu de knop om een random dimensie te kiezen.  
+	- Singleplanet info window gemaakt  
+	- Data dimensies geselecteerd die interessant zijn voor encyclopedie  
+	- Verdiept in code structure en modules in javascript. Meer object oriented programming proberen in te brengen.  
 
 
-**Dinsdag 18 juni**
-Bereikt: 
-	- Functionele dropdown menu gemaakt (nu nog styling)
-	- Betere structuur in code aangebracht
-	- Scatterplot beter te lezen gemaakt door opacity van punten te verlagen, zorgt voor een soort densityplot.
-	- Gezocht naar het zoomable maken van mijn plots
-	- Door middel van het toevoegen van <g> elementen aan het begin van mijn script, de gelaagdheid van de visualisatie en leesbaarheid van de code verbeterd.
+**Dinsdag 18 juni**  
+Bereikt:  
+	- Functionele dropdown menu gemaakt (nu nog styling)  
+	- Betere structuur in code aangebracht  
+	- Scatterplot beter te lezen gemaakt door opacity van punten te verlagen, zorgt voor een soort densityplot.  
+	- Gezocht naar het zoomable maken van mijn plots  
+	- Door middel van het toevoegen van <g> elementen aan het begin van mijn script, de gelaagdheid van de visualisatie en leesbaarheid van de code verbeterd.  
 
 
-Besloten: 
-	- Data moet zoomable zijn.
-	- Styling MOET nu aan gewerkt worden
-	- Codestructure overlaten aan laatste week
-	- Voor geselecteerd datapunt in scatterplot moet een nieuwe circle getekent worden bovenop de scatterplot.
+Besloten:   
+	- Data moet zoomable zijn.  
+	- Styling MOET nu aan gewerkt worden  
+	- Codestructure overlaten aan laatste week  
+	- Voor geselecteerd datapunt in scatterplot moet een nieuwe circle getekent worden bovenop de scatterplot.  
