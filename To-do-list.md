@@ -27,4 +27,5 @@
 
 
 **Storytelling**  
-- Per dimensie verhaaltje/plaatje in div  
+- Per dimensie verhaaltje/plaatje in div   
+- Uitleg visualisatie met tooltip (?)  
