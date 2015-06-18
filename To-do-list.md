@@ -12,7 +12,7 @@
 - menu knoppen goed highlighten (!)  
 - lin of log knop per as in menu  
 - crosshair (opt)  
-- zoomable (opt)  
+- semantic zooming (opt)  
 
 
 **Spv**  
