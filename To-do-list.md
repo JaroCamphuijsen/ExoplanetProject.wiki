@@ -1,0 +1,30 @@
+**Style**  
+- Fonts  
+- Kleuren  
+- Indeling  
+- Stroking and filling  
+- Vormen (Rect vs. rounded rect)  
+
+
+**Mpv**  
+- menu in twee kolommen (!)  
+- menu vanuit juiste richting inschuiven (!)  
+- menu knoppen goed highlighten (!)  
+- lin of log knop per as in menu  
+- crosshair (opt)  
+- zoomable (opt)  
+
+
+**Spv**  
+- Animatie van planeten (opt)  
+
+
+**Infobar**  
+- Volledige dimensienamen (hardcoded of scrapen van NASA legenda) (!)  
+- Eenheden  (!)
+- Van html naar svg  
+- Dimensies clickable maken --> storytelling  
+
+
+**Storytelling**  
+- Per dimensie verhaaltje/plaatje in div  
