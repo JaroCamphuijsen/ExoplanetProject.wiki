@@ -7,8 +7,8 @@
 
 
 **Mpv**  
-- menu in twee kolommen (!)  
-- menu vanuit juiste richting inschuiven (!)  
+V menu in twee kolommen (!)  
+V menu vanuit juiste richting inschuiven (!)  
 - menu knoppen goed highlighten (!)  
 - lin of log knop per as in menu  
 - crosshair (opt)  
