@@ -17,6 +17,7 @@ V menu knoppen goed highlighten (!)
 
 **Spv**  
 - Animatie van planeten (opt)  
+- Aan de hand van eccentriciteit,  het plaatje naar links verschuiven
 
 
 **Infobar**  
