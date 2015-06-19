@@ -22,10 +22,10 @@ V menu knoppen goed highlighten (!)
 **Infobar**  
 - Volledige dimensienamen (hardcoded of scrapen van NASA legenda) (!)  
 - Eenheden  (!)
-- Van html naar svg  
-- Dimensies clickable maken --> storytelling  
+V Van html naar svg  
+V Dimensies clickable maken --> storytelling  
 
 
 **Storytelling**  
 - Per dimensie verhaaltje/plaatje in div   
-- Uitleg visualisatie met tooltip (?)  
+- Uitleg visualisatie in spv  
