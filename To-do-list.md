@@ -9,7 +9,7 @@
 **Mpv**  
 V menu in twee kolommen (!)  
 V menu vanuit juiste richting inschuiven (!)  
-- menu knoppen goed highlighten (!)  
+V menu knoppen goed highlighten (!)  
 - lin of log knop per as in menu  
 - crosshair (opt)  
 - semantic zooming (opt)  
