@@ -21,7 +21,7 @@ V menu knoppen goed highlighten (!)
 
 **Infobar**  
 - Volledige dimensienamen (hardcoded of scrapen van NASA legenda) (!)  
-- Eenheden  (!)
+- Eenheden  (!)   
 V Van html naar svg  
 V Dimensies clickable maken --> storytelling  
 
