@@ -88,5 +88,4 @@ Bereikt: Minimum Viable Product
 - Styling sterk vooruit gegaan
 - Alle functies werken minimaal
 - Klein beetje storytelling toegevoegd dmv scrapen beschrijving 
-- 
  
