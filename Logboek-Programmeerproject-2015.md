@@ -88,4 +88,10 @@ Bereikt: Minimum Viable Product
 - Styling sterk vooruit gegaan
 - Alle functies werken minimaal
 - Klein beetje storytelling toegevoegd dmv scrapen beschrijving 
+
+**Maandag 22 juni**  
+Bereikt:  
+- Nieuwe functionaliteit toegevoegd: highlighten van data punten met zelfde waarde voor geselecteerde dimensie  
+- Begonnen met animatie planeetmodel  
+- Structureren van code. Veel code herschreven en compacter gemaakt.  
  
